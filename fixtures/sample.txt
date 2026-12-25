@@ -1,7 +1,7 @@
 Esempio sintetico di collaudo.
 
 Il progetto immaginario Luminaria contiene 3 moduli: Aurora, Nuvola e Prisma.
-Il colore della tessera dimostrativa è verde.
+Il colore della tessera dimostrativa è blu.
 Identificatore pubblico dimostrativo: SAMPLE-PUBLIC-042.
 
 Questi dati sono inventati; non contengono informazioni reali, personali o riservate.
